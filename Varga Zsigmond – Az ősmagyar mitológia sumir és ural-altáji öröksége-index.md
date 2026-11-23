@@ -1,7 +1,7 @@
 ---
 master_file: "[[@VargaZsigmondOsmagyar]]"
 ---
-# Index for Varga Zsigmond – Ősmagyar mitológia.pdf
+# Index for Varga Zsigmond – Az ősmagyar mitológia sumir és ural-altáji öröksége.pdf
 
 AZ
 ÖSMAGYAR MITOLÓGIA
